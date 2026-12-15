@@ -1,0 +1,101 @@
+sequence_id,lectures,espece,genre,niveau,accession,identite,couverture,evalue,phylum,classe
+seq1,1304,Non classé,,non classé,KU173627,100.0,100.0,7.11023e-128,Inconnu,Inconnu
+seq2,488,Synechococcus sp.,Synechococcus,genre,CP090898,100.0,100.0,2.54562e-127,Cyanobacteriota,Cyanophyceae
+seq3,359,Non classé,,non classé,MT774798,100.0,100.0,2.54562e-127,Inconnu,Inconnu
+seq4,310,Non classé,,non classé,PQ795157,100.0,100.0,7.11023e-128,Inconnu,Inconnu
+seq5,220,Non classé,,non classé,AB919321,100.0,100.0,2.54562e-127,Inconnu,Inconnu
+seq6,177,Non classé,,non classé,MH076594,100.0,100.0,7.11023e-128,Inconnu,Inconnu
+seq7,157,Non classé,,non classé,PZ811579,100.0,100.0,2.54562e-127,Inconnu,Inconnu
+seq8,130,Non classé,,non classé,EU182089,100.0,100.0,2.54562e-127,Inconnu,Inconnu
+seq9,111,Synechococcus sp.,Synechococcus,genre,CP059059,100.0,100.0,2.54562e-127,Cyanobacteriota,Cyanophyceae
+seq10,98,Non classé,,non classé,KX013835,100.0,100.0,7.11023e-128,Inconnu,Inconnu
+seq11,97,Non classé,,non classé,KX669216,100.0,100.0,2.54562e-127,Inconnu,Inconnu
+seq12,88,Non classé,,non classé,MH075245,100.0,100.0,2.54562e-127,Inconnu,Inconnu
+seq13,84,Non classé,,non classé,OP835274,100.0,100.0,2.54562e-127,Inconnu,Inconnu
+seq14,81,Non classé,,non classé,KF816862,100.0,100.0,7.11023e-128,Inconnu,Inconnu
+seq15,79,Halieaceae sp.,Halieaceae,genre,MK603709,100.0,100.0,2.54562e-127,Pseudomonadota,Gammaproteobacteria
+seq16,78,Non classé,,non classé,LC543554,100.0,100.0,2.54562e-127,Inconnu,Inconnu
+seq17,74,Vreelandella aquamarina,Vreelandella,espèce,PZ403886,100.0,100.0,2.54562e-127,Pseudomonadota,Gammaproteobacteria
+seq18,69,Alteromonas macleodii,Alteromonas,espèce,PZ403875,100.0,100.0,2.54562e-127,Pseudomonadota,Gammaproteobacteria
+seq19,65,Conticribra weissflogii,Conticribra,espèce,PV423685,100.0,100.0,2.54562e-127,Bacillariophyta,Thalassiosirophyceae
+seq20,55,Non classé,,non classé,KT731793,100.0,100.0,2.54562e-127,Inconnu,Inconnu
+seq21,54,Rhodobacteraceae sp.,Rhodobacteraceae,genre,MK603671,100.0,100.0,2.54562e-127,Pseudomonadota,Alphaproteobacteria
+seq22,51,Qipengyuania pacifica,Qipengyuania,espèce,PV803914,100.0,100.0,2.54562e-127,Pseudomonadota,Alphaproteobacteria
+seq23,46,Teleaulax amphioxeia,Teleaulax,espèce,OZ373854,100.0,100.0,2.54562e-127,Inconnu,Inconnu
+seq24,44,Pseudoalteromonas sp.,Pseudoalteromonas,genre,PQ359760,100.0,100.0,2.54562e-127,Pseudomonadota,Gammaproteobacteria
+seq25,42,Non classé,,non classé,JX173769,99.60474308300395,100.0,1.18436e-125,Inconnu,Inconnu
+seq26,40,Non classé,,non classé,KP769495,100.0,100.0,2.54562e-127,Inconnu,Inconnu
+seq27,40,Tetraselmis sp.,Tetraselmis,genre,LN735303,97.23320158102767,100.0,1.20124e-115,Chlorophyta,Chlorodendrophyceae
+seq28,39,Marinobacter nauticus,Marinobacter,espèce,QB355245,100.0,100.0,2.54562e-127,Pseudomonadota,Gammaproteobacteria
+seq29,39,Acinetobacter guillouiae,Acinetobacter,espèce,PZ476631,100.0,100.0,2.54562e-127,Pseudomonadota,Gammaproteobacteria
+seq30,38,Non classé,,non classé,MF498272,100.0,100.0,2.54562e-127,Inconnu,Inconnu
+seq31,35,Non classé,,non classé,MT464582,100.0,100.0,2.54562e-127,Inconnu,Inconnu
+seq32,35,Non classé,,non classé,KX936088,100.0,100.0,2.54562e-127,Inconnu,Inconnu
+seq33,34,Non classé,,non classé,AB974115,100.0,100.0,2.54562e-127,Inconnu,Inconnu
+seq34,33,Non classé,,non classé,KU676119,97.62845849802372,100.0,9.28613e-117,Inconnu,Inconnu
+seq35,33,Non classé,,non classé,KU173627,99.60629921259843,100.0,3.30807e-126,Inconnu,Inconnu
+seq36,32,Non classé,,non classé,MH074953,100.0,100.0,2.54562e-127,Inconnu,Inconnu
+seq37,32,Non classé,,non classé,FJ436597,100.0,100.0,2.54562e-127,Inconnu,Inconnu
+seq38,32,Non classé,,non classé,PQ494565,100.0,100.0,2.54562e-127,Inconnu,Inconnu
+seq39,31,Non classé,,non classé,KP204602,100.0,100.0,2.54562e-127,Inconnu,Inconnu
+seq40,31,Non classé,,non classé,ON706070,100.0,100.0,2.54562e-127,Inconnu,Inconnu
+seq41,31,Nitrosopumilus ureiphilus,Nitrosopumilus,espèce,CP026995,100.0,100.0,2.54562e-127,Nitrososphaerota,Nitrososphaeria
+seq42,31,Non classé,,non classé,KX013978,100.0,100.0,2.54562e-127,Inconnu,Inconnu
+seq43,31,Rubripirellula lacrimiformis,Rubripirellula,espèce,CP036525,100.0,100.0,2.54562e-127,Planctomycetota,Planctomycetia
+seq44,30,Non classé,,non classé,FR685568,100.0,100.0,2.54562e-127,Inconnu,Inconnu
+seq45,30,Non classé,,non classé,KU964521,100.0,100.0,2.54562e-127,Inconnu,Inconnu
+seq46,30,Non classé,,non classé,ON195827,100.0,100.0,2.54562e-127,Inconnu,Inconnu
+seq47,29,Non classé,,non classé,ON706075,100.0,100.0,2.54562e-127,Inconnu,Inconnu
+seq48,29,Non classé,,non classé,JF948363,99.2094861660079,100.0,5.51029e-124,Inconnu,Inconnu
+seq49,28,Non classé,,non classé,KF786606,100.0,100.0,2.54562e-127,Inconnu,Inconnu
+seq50,28,Non classé,,non classé,KF917754,100.0,100.0,7.11023e-128,Inconnu,Inconnu
+seq51,27,Non classé,,non classé,JX405883,100.0,100.0,2.54562e-127,Inconnu,Inconnu
+seq52,27,Candidatus Actinomarina sp.,Candidatus Actinomarina,genre,ON028368,100.0,100.0,7.11023e-128,Actinomycetota,Actinomycetes
+seq53,26,Idiomarina sp.,Idiomarina,genre,OP902300,100.0,100.0,2.54562e-127,Pseudomonadota,Gammaproteobacteria
+seq54,25,Non classé,,non classé,FJ349832,100.0,100.0,2.54562e-127,Inconnu,Inconnu
+seq55,25,Non classé,,non classé,PQ494213,100.0,100.0,2.54562e-127,Inconnu,Inconnu
+seq56,24,Non classé,,non classé,MT667745,100.0,100.0,7.11023e-128,Inconnu,Inconnu
+seq57,24,Halieaceae sp.,Halieaceae,genre,MK603636,100.0,100.0,2.54562e-127,Pseudomonadota,Gammaproteobacteria
+seq58,24,Non classé,,non classé,KP638795,100.0,100.0,2.54562e-127,Inconnu,Inconnu
+seq59,24,Non classé,,non classé,KJ509695,100.0,100.0,2.54562e-127,Inconnu,Inconnu
+seq60,22,Delta proteobacterium,Delta,espèce,HQ675341,100.0,100.0,2.54562e-127,Inconnu,Inconnu
+seq61,22,Non classé,,non classé,PQ495175,100.0,100.0,2.54562e-127,Inconnu,Inconnu
+seq62,22,Non classé,,non classé,KF972688,100.0,100.0,2.54562e-127,Inconnu,Inconnu
+seq63,21,Non classé,,non classé,GU326646,100.0,100.0,2.54562e-127,Inconnu,Inconnu
+seq64,21,Non classé,,non classé,OW751587,100.0,100.0,2.54562e-127,Inconnu,Inconnu
+seq65,21,Non classé,,non classé,JX405560,100.0,100.0,2.54562e-127,Inconnu,Inconnu
+seq66,21,Non classé,,non classé,KU173627,99.2094861660079,99.60629921259843,5.53557e-124,Inconnu,Inconnu
+seq67,21,Non classé,,non classé,KX648327,100.0,100.0,2.54562e-127,Inconnu,Inconnu
+seq68,20,Tetraselmis convolutae,Tetraselmis,espèce,LN735267,98.41897233201581,100.0,1.19277e-120,Chlorophyta,Chlorodendrophyceae
+seq69,20,Salinimonas lutimaris,Salinimonas,espèce,OR262889,100.0,100.0,2.54562e-127,Pseudomonadota,Gammaproteobacteria
+seq70,19,Non classé,,non classé,MH077256,100.0,100.0,2.54562e-127,Inconnu,Inconnu
+seq71,19,Non classé,,non classé,KX952421,100.0,100.0,2.54562e-127,Inconnu,Inconnu
+seq72,18,Thalassococcus sp.,Thalassococcus,genre,PZ457843,100.0,100.0,2.54562e-127,Pseudomonadota,Alphaproteobacteria
+seq73,18,Non classé,,non classé,MF039951,100.0,100.0,2.54562e-127,Inconnu,Inconnu
+seq74,18,Triceratium dubium,Triceratium,espèce,NC_038002,100.0,100.0,2.54562e-127,Bacillariophyta,Thalassiosirophyceae
+seq75,18,Non classé,,non classé,PQ494498,100.0,100.0,2.54562e-127,Inconnu,Inconnu
+seq76,18,Non classé,,non classé,KX934419,99.60629921259843,100.0,3.30807e-126,Inconnu,Inconnu
+seq77,18,Non classé,,non classé,PQ494486,100.0,100.0,7.11023e-128,Inconnu,Inconnu
+seq78,18,Non classé,,non classé,KU676119,100.0,99.60474308300395,9.15567e-127,Inconnu,Inconnu
+seq79,18,Non classé,,non classé,EU930675,100.0,100.0,2.54562e-127,Inconnu,Inconnu
+seq80,17,MAG: sp.,MAG:,genre,OY760942,98.81422924901186,100.0,2.56369e-122,Pseudomonadota,Gammaproteobacteria
+seq81,17,Non classé,,non classé,KY276398,100.0,100.0,2.54562e-127,Inconnu,Inconnu
+seq82,16,Non classé,,non classé,PQ494891,100.0,100.0,2.54562e-127,Inconnu,Inconnu
+seq83,16,Halieaceae sp.,Halieaceae,genre,KU382425,99.2094861660079,100.0,5.51029e-124,Pseudomonadota,Gammaproteobacteria
+seq84,16,Non classé,,non classé,KT731878,100.0,100.0,2.54562e-127,Inconnu,Inconnu
+seq85,16,Non classé,,non classé,KT976624,100.0,100.0,7.11023e-128,Inconnu,Inconnu
+seq86,16,Non classé,,non classé,KU173627,99.60629921259843,100.0,3.30807e-126,Inconnu,Inconnu
+seq87,16,Non classé,,non classé,KU173627,99.60629921259843,100.0,3.30807e-126,Inconnu,Inconnu
+seq88,15,Non classé,,non classé,KX934419,100.0,100.0,7.11023e-128,Inconnu,Inconnu
+seq89,15,Alteromonas macleodii,Alteromonas,espèce,CP147978,100.0,100.0,2.54562e-127,Pseudomonadota,Gammaproteobacteria
+seq90,15,Idiomarina aquatica,Idiomarina,espèce,PZ413939,100.0,100.0,2.54562e-127,Pseudomonadota,Gammaproteobacteria
+seq91,15,Demequina globuliformis,Demequina,espèce,PX362130,100.0,100.0,2.54562e-127,Actinomycetota,Actinomycetes
+seq92,15,Non classé,,non classé,KC001790,100.0,100.0,2.54562e-127,Inconnu,Inconnu
+seq93,14,Halieaceae sp.,Halieaceae,genre,MK603669,100.0,100.0,2.54562e-127,Pseudomonadota,Gammaproteobacteria
+seq94,14,Non classé,,non classé,MH077083,100.0,100.0,2.54562e-127,Inconnu,Inconnu
+seq95,14,Non classé,,non classé,PQ490843,100.0,100.0,2.54562e-127,Inconnu,Inconnu
+seq96,14,Non classé,,non classé,KT974165,100.0,100.0,2.54562e-127,Inconnu,Inconnu
+seq97,14,Exiguobacterium sp.,Exiguobacterium,genre,PZ419927,100.0,100.0,2.54562e-127,Bacillota,Bacilli
+seq98,14,MAG: sp.,MAG:,genre,OZ244207,100.0,100.0,2.54562e-127,Planctomycetota,Planctomycetia
+seq99,14,Candidatus Pelagibacter sp.,Candidatus Pelagibacter,genre,CP020778,100.0,100.0,2.54562e-127,Pseudomonadota,Alphaproteobacteria
+seq100,14,Non classé,,non classé,AB919321,100.0,98.81422924901186,1.18436e-125,Inconnu,Inconnu

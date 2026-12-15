@@ -1,0 +1,17 @@
+# Secrets : contient l'email et la clé API NCBI
+config.yaml
+
+# Données et résultats (régénérables)
+data/
+results/blast_cache*.json
+
+# Environnements virtuels
+.venv/
+.venv-*/
+
+# Python
+__pycache__/
+.pytest_cache/
+
+# Métadonnées Windows des fichiers téléchargés
+*:Zone.Identifier

@@ -1,0 +1,24 @@
+# Copie ce fichier en "config.yaml" et remplis tes infos.
+# (config.yaml ne doit jamais être mis sur GitHub)
+ncbi:
+  email: "ton.email@exemple.fr"     # obligatoire pour NCBI
+  api_key: ""                       # optionnel mais conseillé (plus rapide)
+  blast_database: "core_nt"
+
+download:
+  run_accession: ""                 # ex. SRR... (rempli après l'étape "search")
+  max_reads: 20000                  # on ne prend que les N premières lectures
+
+qc:
+  min_quality: 20                   # qualité min pour couper la fin des lectures
+  min_mean_quality: 25
+  min_length: 150
+  max_n_fraction: 0.02
+
+blast:
+  top_sequences: 100                # nb de séquences uniques envoyées à BLAST
+  min_abundance: 5                  # on ignore les séquences rares
+  species_identity: 97.0            # % d'identité min pour nommer une espèce
+  genus_identity: 95.0              # % d'identité min pour nommer un genre
+  min_coverage: 80.0                # % de couverture min
+  pause_seconds: 3
